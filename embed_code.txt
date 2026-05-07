@@ -1,0 +1,10 @@
+Video URL:
+https://griataj18.github.io/player/?list=https://raw.githubusercontent.com/griataj18/a674b8992b9b240e/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://griataj18.github.io/player/?list=https://raw.githubusercontent.com/griataj18/a674b8992b9b240e/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/dfdfdbeb9100299e020ee332679e68b8.ass
+  - eng (Signs/Songs [neohevc/LazyRemux]): https://user-images.dizzyhost.tech/subtitles/03c5df80ec7ecd8aeae136f5c0a485bd.ass
+  - eng (Full Subtitles [neohevc/LazyRemux]): https://user-images.dizzyhost.tech/subtitles/58f6da182a8cf08a2eb4f9fcf2ee162b.ass
